@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Markup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bjqs.css"> 
+
+    <script src="js/jquery-1.6.2.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.6.2.min.js"></script>
+    
+</head>
+<body>
+    
+        <div id="wrapper">
+            
+            <div id="header">
+                <img src="logo.jpeg" alt="logo" id="logo">
+                <ul id="menu-utama">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Tutorial</a></li>
+                    <li><a href="#">Video</a></li>
+                </ul>
+
+                <form id="search">
+                    <input type="text" name="search" placeholder="Search...">
+                </form>
+            </div>
+            <div id="slideshow">
+                <ul class="bjqs">
+                    <li><img src="novelsatu.jpeg" title="novel 'Rumah untuk Alie' by Lenn Liu"></li>
+                    <li><img src="/noveldua.jpeg" title="novel '00.00' by Ameylia Falensia"></li>
+                </ul>
+            </div>
+    
+            <div id="daftar-artikel">
+                <div class="artikel">
+                    <img src="novelsatu.jpeg" alt="rumah untuk alie">
+                    <h1>Rumah untuk Alie</h1>
+                    <b>Feb 27, 2024</b> | <b>Reads : 6,577,000+</b>
+                    <p>Cerita yang sangat menyayat hati tentang Alie, seorang anak yang merasa tidak diinginkan di keluarganya sendiri. Alie terus mencari arti "rumah" yang sebenarnya di tengah rasa sakit dan penolakan.</p>
+                    <a href="#" class="btn-read">Read</a>
+                </div>
+    
+                <div class="artikel">
+                    <img src="noveldua.jpeg" alt="00.00">
+                    <h1>00.00</h1>
+                    <b>Feb 12, 2021</b> | <b>Reads : 1,000,000+</b>
+                    <p>Menceritakan kehidupan Lengkara Putri Langit yang berubah drastis jadi kelam setelah ayahnya menikah lagi. Penuh dengan konflik keluarga dan perjuangan batin yang emosional.</p>
+                    <a href="#" class="btn-read">Read</a>
+                </div>
+                <div class="artikel">
+                    <img src="noveltiga.jpeg" alt="langit kala senja">
+                    <h1>Langit Kala Senja</h1>
+                    <b>Maret 13, 2024</b> | <b>Reads : 1,000,000+</b>
+                    <p>Mengisahkan tentang Langit dan Senja. Langit yang punya karakter kuat harus berhadapan dengan Senja dalam dinamika hubungan remaja yang penuh warna, komitmen, dan pencarian jati diri.</p>
+                    <a href="#" class="btn-read">Read</a>
+                </div>
+            </div>
+
+    
+            <div id="sidebar">
+                <h2>Who we are?</h2>
+                <p>Reader's Nook adalah sebuah platform digital yang dirancang sebagai sudut baca personal untuk para pecinta literatur, khususnya genre fiksi remaja dan drama emosional.</p>
+                
+                <h2>Artikel berdasarkan kategori</h2>
+                <ul>
+                    <li><a href="#">HTML dan CSS</a></li>
+                    <li><a href="#">Javascript</a></li>
+                    <li><a href="#">Photoshop</a></li>
+                    <li><a href="#">Inspirasi</a></li>
+                    <li><a href="#">Berita</a></li>
+                    <li><a href="#">Off Topic</a></li>
+                </ul>
+            </div>
+    
+            <div id="footer">
+                <p>ariona.net copyright 2012 by Ariona,Rian</p>
+            </div>
+    
+        </div> 
+        <script>
+            $(document).ready(function(){
+                $('#slideshow').bjqs({
+                    'width' : 740,
+                    'height' : 350,
+                    'showMarkers' : true,
+                    'showControls' : true
+                });
+            });
+        </script>
+    </body>
+    </html>
+    
+    
+    
